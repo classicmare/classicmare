@@ -1,11 +1,11 @@
 <br>
 <p align="center">      
       bagel <br> social4 <br>
-                              <img src="https://komarev.com/ghpvc/?username=butcherys&label=🕶️⁠&color=grey"> <br>
-       <br>
-      <img src="https://files.catbox.moe/vn9wki.png"> 
+                              <img src="https://komarev.com/ghpvc/?username=butcherys&label=🍜⁠&color=grey"> <br>
+      <img src="https://files.catbox.moe/112r5o.png"> 
       <br>
-      <sub>classic sans x nightmare , komahina , and takuei fan</sub>
+      <sub>i like kingdom hearts & persona 
+      <br> faves are roxas , ryuji , yosuke and kanji</sub>
 <br>
 </p>
 <br>
